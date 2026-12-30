@@ -54,10 +54,10 @@ Let's make your template dynamic by adding variables:
 
 Congratulations! You've created your first dynamic PDF template. Here are some next steps:
 
-- **[Explore more elements](elements.md)**: Add images, tables, QR codes, and more
-- **[Learn about variables](working-with-variables.md)**: Create complex data structures
-- **[Style your template](template-themes.md)**: Customize colors, fonts, and layouts
-- **[Automate generation](../integrations/index.md)**: Use our API or integrations
+- **[Explore more elements](../template-guide/creating/elements.md)**: Add images, tables, QR codes, and more
+- **[Learn about variables](../template-guide/dynamic-content/variables.md)**: Create complex data structures
+- **[Style your template](../template-guide/dynamic-content/themes.md)**: Customize colors, fonts, and layouts
+- **[Automate generation](../developer-guide/index.md)**: Use our API or integrations
 
 ### Quick Video Tutorial
 
