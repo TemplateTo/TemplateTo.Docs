@@ -1,4 +1,5 @@
 site_name: TemplateTo Documentation
+site_url: https://docs.templateto.com/
 extra:
   generator: false
   social:
